@@ -7,5 +7,9 @@
 ## 1.1. Narrative
 
 ## 1.2. What is shipping in v1
+- richcat: _rich_ `cat` command.
+- Basic features of `cat`.
 
 # 2. Timeline for v1.0
+- 0.0
+  - Basic features of `cat`.
