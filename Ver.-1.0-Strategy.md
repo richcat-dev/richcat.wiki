@@ -11,5 +11,5 @@
 - Basic features of `cat`.
 
 # 2. Timeline for v1.0
-- 0.0
+- **0.0**
   - Basic features of `cat`.
