@@ -8,8 +8,9 @@
 
 ## 1.2. What is shipping in v1
 - richcat: _rich_ `cat` command.
-- Basic features of `cat`.
 
 # 2. Timeline for v1.0
 - **0.0**
-  - Basic features of `cat`.
+  - Standard output.
+- **0.1**
+  - Adapt filetype: `.ipynb` (#5)
