@@ -13,4 +13,6 @@
 - **0.0**
   - Standard output.
 - **0.1**
-  - Adapt pager(#20)
+  - Adapt pager. (#20)
+- **0.X**
+  - Adapt `.ipynb` files. (#5)
