@@ -13,8 +13,8 @@
 - **0.0**
   - Standard output.
 - **0.1**
-  - Adapt pager. (#20)
+  - Support pager. (#20)
 - **0.2**
-  - Update usability. (#31)
+  - Improve usability. (#31)
 - **0.X**
-  - Adapt `.ipynb` files. (#5)
+  - Support `.ipynb` files. (#5)
