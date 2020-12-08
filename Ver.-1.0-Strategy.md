@@ -13,15 +13,15 @@
 - **0.0**
   - Standard output
 
-- **0.1**
+- **0.1** - Make release
   - Support pager (#20)
 
-- **0.2** (Now)
+- **0.2** - Improve usability
   - Command acceleration (#31, #35)
   - Refactoring (#32)
   - Update README (#37)
 
-- **0.3**
+- **0.3** - Improve support filetype
   - Support pipeline input (#38)
   - Support csv columns (#18)
   - Suppoert directory input (#39)
