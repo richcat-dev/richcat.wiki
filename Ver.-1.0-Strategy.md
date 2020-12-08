@@ -16,7 +16,7 @@
 - **0.1**
   - Support pager (#20)
 
-- **0.2** (NOW)
+- **0.2** (Now)
   - Command acceleration (#31, #35)
   - Support pipeline (#38)
   - Refactoring (#32)
