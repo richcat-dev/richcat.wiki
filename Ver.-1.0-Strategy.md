@@ -21,6 +21,7 @@
   - Support pipeline (#38)
   - Refactoring (#32)
   - Support csv columns (#18)
+  - Update README (#37)
 
 - **0.X**
   - Support `.ipynb` files (#5)
