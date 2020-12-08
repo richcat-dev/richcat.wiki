@@ -24,6 +24,7 @@
 - **0.3**
   - Support pipeline input (#38)
   - Support csv columns (#18)
+  - Suppoert directory input (#39)
 
 - **0.X**
   - Support `.ipynb` files (#5)
