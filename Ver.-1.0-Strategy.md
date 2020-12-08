@@ -26,7 +26,7 @@
   - Support csv columns (#18)
   - Suppoert directory input (#39)
 
-- **0.X**
+- **0.4**
   - Support `.ipynb` files (#5)
 
 - **1.0**
