@@ -22,7 +22,7 @@
   - Update README (#37)
 
 - **0.3**
-  - Support pipeline (#38)
+  - Support pipeline input (#38)
   - Support csv columns (#18)
 
 - **0.X**
