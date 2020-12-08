@@ -22,3 +22,5 @@
 
 - **0.X**
   - Support `.ipynb` files (#5)
+
+- **1.0**
