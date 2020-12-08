@@ -18,10 +18,12 @@
 
 - **0.2** (Now)
   - Command acceleration (#31, #35)
-  - Support pipeline (#38)
   - Refactoring (#32)
-  - Support csv columns (#18)
   - Update README (#37)
+
+- **0.3**
+  - Support pipeline (#38)
+  - Support csv columns (#18)
 
 - **0.X**
   - Support `.ipynb` files (#5)
