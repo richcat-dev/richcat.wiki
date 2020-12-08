@@ -12,9 +12,11 @@
 # 2. Timeline for v1.0
 - **0.0**
   - Standard output
+
 - **0.1**
   - Support pager (#20)
-- **0.2**
+
+- **0.2** (NOW)
   - Command acceleration (#31, #35)
   - Support pipeline (#38)
   - Refactoring (#32)
