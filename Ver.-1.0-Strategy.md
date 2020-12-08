@@ -11,10 +11,14 @@
 
 # 2. Timeline for v1.0
 - **0.0**
-  - Standard output.
+  - Standard output
 - **0.1**
-  - Support pager. (#20)
+  - Support pager (#20)
 - **0.2**
-  - Improve usability. (#31)
+  - Command acceleration (#31, #35)
+  - Support pipeline (#38)
+  - Refactoring (#32)
+  - Support csv columns (#18)
+
 - **0.X**
-  - Support `.ipynb` files. (#5)
+  - Support `.ipynb` files (#5)
