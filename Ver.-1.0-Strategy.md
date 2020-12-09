@@ -11,21 +11,22 @@
 
 # 2. Timeline for v1.0
 - **0.0**
-  - Standard output
+  - [x] Standard output
 
 - **0.1** - Make release
-  - Support pager (#20)
+  - [x] Support pager (#20)
 
 - **0.2** - Improve usability
-  - Command acceleration (#31, #35)
-  - Refactoring (#32)
-  - Update README (#37)
+  - [x] Command acceleration (#31, #35)
+  - [x] Refactoring (#32)
+  - [x] Update README (#37)
 
 - **0.3** - Make stable base features (Now)
-  - :done: Support csv columns (#18)
-  - Handle error input (#39, #51, #52)
+  - [x] Support csv columns (#18)
+  - [ ] Handle error input (#39, #51, #52)
+  - [ ] Support wildcard input (#40, #49)
 
 - **0.4** - Improve support filetype
-  - Support `.ipynb` files (#5)
+  - [ ] Support `.ipynb` files (#5)
 
 - **1.0**
