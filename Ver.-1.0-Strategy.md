@@ -23,7 +23,7 @@
 
 - **0.3** - Make stable base features (Now)
   - [x] Support csv columns (#18)
-  - [ ] Handle error input (#39, #51, #52)
+  - [x] Handle error input (#39, #51, #52)
   - [ ] Support wildcard input (#40, #49)
 
 - **0.4** - Improve support filetype
