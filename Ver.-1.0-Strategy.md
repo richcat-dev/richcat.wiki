@@ -21,10 +21,9 @@
   - Refactoring (#32)
   - Update README (#37)
 
-- **0.3** - Make stable base features 
-  - Support pipeline input (#38)
-  - Support csv columns (#18)
-  - Suppoert directory input (#39)
+- **0.3** - Make stable base features (Now)
+  - :done: Support csv columns (#18)
+  - Handle error input (#39, #51, #52)
 
 - **0.4** - Improve support filetype
   - Support `.ipynb` files (#5)
