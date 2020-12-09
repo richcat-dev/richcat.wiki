@@ -24,10 +24,12 @@
 - **0.3** - Make stable base features (Now)
   - [x] Support csv columns (#18)
   - [x] Handle error input (#39, #51, #52)
+
+- **0.4** - Refactoring main process
   - [ ] Refactoring (#48)
   - [ ] Support wildcard input (#40, #49)
 
-- **0.4** - Improve support filetype
+- **0.5** - Improve support filetype
   - [ ] Support `.ipynb` files (#5)
 
 - **1.0**
