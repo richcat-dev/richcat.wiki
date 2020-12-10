@@ -31,8 +31,9 @@
     - [ ] Support wildcard input (#40, #49)
     - [ ] Auto adjust width (#42)
     - [ ] Surround markdown preview by Panel (#53)
-  - 0.4.1 - Bug fix
+  - 0.4.1 - Small update and fix
     - [ ] Fix broken pipe (#55)
+    - [ ] Decolate help (#62)
   - 0.4.2 - Update CSV usability
     - [ ] Add option for decide how many columns do you preview in CSV (#58)
     - [ ] Add index option in CSV (#59)
