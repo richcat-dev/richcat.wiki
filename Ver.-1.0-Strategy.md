@@ -42,5 +42,3 @@
     - [ ] Support `.ipynb` files (#5)
   - 0.5.1 - Support JSON files
     - [ ] Support `.json` files (#6)
-
-- **1.0**
