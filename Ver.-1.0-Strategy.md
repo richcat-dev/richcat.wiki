@@ -28,6 +28,7 @@
 - **0.4** - Update main process
   - [ ] Refactoring (#48)
   - [ ] Support wildcard input (#40, #49)
+  - [ ] Auto adjust width (#42)
 
 - **0.5** - Improve support filetype
   - [ ] Support `.ipynb` files (#5)
