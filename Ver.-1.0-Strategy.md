@@ -29,6 +29,7 @@
   - [x] Refactoring (#48, #57)
   - [ ] Support wildcard input (#40, #49)
   - [ ] Auto adjust width (#42)
+  - [ ] Surround markdown preview by Panel (#53)
 
 - **0.5** - Improve support filetype
   - [ ] Support `.ipynb` files (#5)
