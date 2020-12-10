@@ -13,6 +13,6 @@
 - **0.0**
 - **0.1** - Make release
 - **0.2** - Improve usability
-- **0.3** - Make stable base features <-[NOW]
+- **0.3** - Make stable base features
 - **0.4** - Update main process
 - **0.5** - Improve support filetypes
