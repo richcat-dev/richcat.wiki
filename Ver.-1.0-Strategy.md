@@ -21,11 +21,11 @@
   - [x] Refactoring (#32)
   - [x] Update README (#37)
 
-- **0.3** - Make stable base features (Now)
+- **0.3** - Make stable base features <-[NOW]
   - [x] Support csv columns (#18)
   - [x] Handle error input (#39, #51, #52)
 
-- **0.4** - Refactoring main process
+- **0.4** - Update main process
   - [ ] Refactoring (#48)
   - [ ] Support wildcard input (#40, #49)
 
