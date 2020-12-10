@@ -31,10 +31,10 @@
   - [ ] Auto adjust width (#42)
   - [ ] Surround markdown preview by Panel (#53)
 
-- **0.5** - Support `.ipynb`
-  - [ ] Support `.ipynb` files (#5)
-
-- **0.6** - Support `.json`
-  - [ ] Support `.json` files (#6)
+- **0.5** - Improve support filetypes
+  - 0.5.1
+    - [ ] Support `.ipynb` files (#5)
+  - 0.5.2
+    - [ ] Support `.json` files (#6)
 
 - **1.0**
