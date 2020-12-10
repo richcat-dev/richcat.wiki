@@ -26,15 +26,21 @@
   - [x] Handle error input (#39, #51, #52)
 
 - **0.4** - Update main process
-  - [x] Refactoring (#48, #57)
-  - [ ] Support wildcard input (#40, #49)
-  - [ ] Auto adjust width (#42)
-  - [ ] Surround markdown preview by Panel (#53)
+  - 0.4.0 - Main update
+    - [x] Refactoring (#48, #57)
+    - [ ] Support wildcard input (#40, #49)
+    - [ ] Auto adjust width (#42)
+    - [ ] Surround markdown preview by Panel (#53)
+  - 0.4.1 - Bug fix
+    - [ ] Fix broken pipe (#55)
+  - 0.4.2 - Update CSV usability
+    - [ ] Add option for decide how many columns do you preview in CSV (#58)
+    - [ ] Add index option in CSV (#59)
 
 - **0.5** - Improve support filetypes
-  - 0.5.0
+  - 0.5.0 - Support Jupyter Notebook files
     - [ ] Support `.ipynb` files (#5)
-  - 0.5.1
+  - 0.5.1 - Support JSON files
     - [ ] Support `.json` files (#6)
 
 - **1.0**
