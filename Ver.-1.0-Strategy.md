@@ -26,7 +26,7 @@
   - [x] Handle error input (#39, #51, #52)
 
 - **0.4** - Update main process
-  - [x] Refactoring (#48)
+  - [x] Refactoring (#48, #57)
   - [ ] Support wildcard input (#40, #49)
   - [ ] Auto adjust width (#42)
 
